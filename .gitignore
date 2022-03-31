@@ -48,3 +48,5 @@ cool-retro-term
 
 .DS_Store
 *.app
+config.bat
+node_modules
